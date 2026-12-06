@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 5320 1000 330" width="1000" height="330">
+<!-- The lamplighter is Copyright (C) 2026 Jeremy Collins. All rights reserved. https://beetlebug.org/ztk/mascot/ -->
+<defs>
+<linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="5650">
+<stop offset="0" stop-color="#3a2a48"/><stop offset="0.08" stop-color="#241b38"/><stop offset="0.35" stop-color="#17122a"/><stop offset="1" stop-color="#0e0b1a"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ffd27a" stop-opacity="0.42"/><stop offset="0.3" stop-color="#ffb35c" stop-opacity="0.16"/><stop offset="0.7" stop-color="#ff9a3c" stop-opacity="0.05"/><stop offset="1" stop-color="#ff9a3c" stop-opacity="0"/></radialGradient>
+<linearGradient id="fadeL" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<linearGradient id="fadeR" x1="1" x2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<linearGradient id="fadeT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<linearGradient id="fadeB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<filter id="feather" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="10"/></filter>
+<filter id="soft" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<style>
+.a{animation-fill-mode:both;animation-timing-function:ease-out}
+.glow{transform-box:fill-box;transform-origin:center;animation-name:glow;animation-duration:.8s}
+@keyframes glow{from{opacity:0;transform:scale(.3)}}
+.lantern{animation-name:lantern;animation-duration:.5s}
+@keyframes lantern{from{fill:#4c4466}}
+.pole{animation-name:reach;animation-duration:.5s}
+@keyframes reach{50%{transform:translateY(-3px)}}
+.walk{transform:translateX(58px);animation-name:walk;animation-duration:.5s;animation-timing-function:ease-in-out}
+@keyframes walk{from{transform:translateX(0)}}
+.tw{animation:tw 4s ease-in-out infinite alternate}
+@keyframes tw{to{opacity:.12}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0" y="5320" width="1000" height="330" fill="url(#sky)"/>
+<circle class="tw" style="animation-duration:4.9s;animation-delay:-3.2s" cx="770.6" cy="5377.0" r="0.9" fill="#d8cff0" opacity="0.62"/>
+<circle class="tw" style="animation-duration:3.4s;animation-delay:-2.5s" cx="845.6" cy="5499.9" r="0.9" fill="#d8cff0" opacity="0.56"/>
+<circle class="tw" style="animation-duration:5.1s;animation-delay:-3.6s" cx="923.6" cy="5341.8" r="0.9" fill="#d8cff0" opacity="0.56"/>
+<circle class="tw" style="animation-duration:4.2s;animation-delay:-2.8s" cx="885.7" cy="5405.8" r="0.9" fill="#d8cff0" opacity="0.37"/>
+<circle class="tw" style="animation-duration:4.5s;animation-delay:-2.2s" cx="876.8" cy="5319.6" r="1.6" fill="#d8cff0" opacity="0.42"/>
+<circle class="tw" style="animation-duration:4.2s;animation-delay:-1.5s" cx="270.1" cy="5534.7" r="1.6" fill="#d8cff0" opacity="0.67"/>
+<circle class="tw" style="animation-duration:3.3s;animation-delay:-2.3s" cx="608.2" cy="5557.3" r="0.9" fill="#d8cff0" opacity="0.66"/>
+<circle class="tw" style="animation-duration:6.4s;animation-delay:-3.6s" cx="363.6" cy="5326.7" r="1.6" fill="#d8cff0" opacity="0.53"/>
+<circle class="tw" style="animation-duration:5.1s;animation-delay:-3.4s" cx="985.2" cy="5495.8" r="0.9" fill="#d8cff0" opacity="0.35"/>
+<circle class="tw" style="animation-duration:5.6s;animation-delay:-3.7s" cx="222.0" cy="5622.4" r="0.9" fill="#d8cff0" opacity="0.59"/>
+<path d="M 880 370 C 880.0 590.0 555.0 590.0 555.0 810.0 C 555.0 1025.0 445.0 1025.0 445.0 1240.0 C 445.0 1455.0 555.0 1455.0 555.0 1670.0 C 555.0 1885.0 445.0 1885.0 445.0 2100.0 C 445.0 2420.0 522.0 2420.0 522.0 2740.0 C 522.0 3060.0 478.0 3060.0 478.0 3380.0 C 478.0 3700.0 522.0 3700.0 522.0 4020.0 C 522.0 4340.0 478.0 4340.0 478.0 4660.0 C 478.0 4980.0 522.0 4980.0 522.0 5300.0 C 522.0 5430.0 500.0 5430.0 500.0 5560.0" fill="none" stroke="#2a2142" stroke-width="22" stroke-linecap="round" opacity="0.3"/><path d="M 880 370 C 880.0 590.0 555.0 590.0 555.0 810.0 C 555.0 1025.0 445.0 1025.0 445.0 1240.0 C 445.0 1455.0 555.0 1455.0 555.0 1670.0 C 555.0 1885.0 445.0 1885.0 445.0 2100.0 C 445.0 2420.0 522.0 2420.0 522.0 2740.0 C 522.0 3060.0 478.0 3060.0 478.0 3380.0 C 478.0 3700.0 522.0 3700.0 522.0 4020.0 C 522.0 4340.0 478.0 4340.0 478.0 4660.0 C 478.0 4980.0 522.0 4980.0 522.0 5300.0 C 522.0 5430.0 500.0 5430.0 500.0 5560.0" fill="none" stroke="#ffd27a" stroke-width="5" stroke-dasharray="1 15" stroke-linecap="round" opacity="0.35"/>
+<circle class="a glow" style="animation-delay:7.8s" cx="522.0" cy="5211.6" r="300" fill="url(#glow)"/>
+<ellipse class="a glow" style="animation-delay:7.8s" cx="522.0" cy="5302.0" rx="120" ry="9" fill="#ffb35c" opacity="0.35" filter="url(#soft)"/>
+<circle class="a glow" style="animation-delay:8.6s" cx="500.0" cy="5471.6" r="300" fill="url(#glow)"/>
+<ellipse class="a glow" style="animation-delay:8.6s" cx="500.0" cy="5562.0" rx="120" ry="9" fill="#ffb35c" opacity="0.35" filter="url(#soft)"/>
+<text x="500" y="5400.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="27" fill="#e6dac4">The last lamp is lit. Each project has its page on beetlebug.org.</text>
+<rect x="497.4" y="5487.2" width="5.2" height="72.8" rx="1" fill="#2b2440"/><polygon class="a lantern" style="animation-delay:8.6s" points="484.4,5461.2 515.6,5461.2 510.4,5487.2 489.6,5487.2" fill="#ffd27a"/><polygon points="479.2,5461.2 500.0,5445.6 520.8,5461.2" fill="#2b2440" stroke="#2b2440" stroke-width="2" stroke-linejoin="round"/>
+<g transform="translate(474.8,5560.0)"><g class="a walk" style="animation-delay:8.8s"><g transform="scale(2.6)"><g class="a pole" style="animation-delay:8.3s"><line x1="8.2" y1="-2.5" x2="9.6" y2="-24" stroke="#c8b088" stroke-width="1.3" stroke-linecap="round"/><ellipse cx="9.7" cy="-26.5" rx="3.4" ry="4.2" fill="#ff9a3c"/><ellipse cx="9.7" cy="-25.8" rx="1.4" ry="2" fill="#ffd27a"/></g><rect x="-6.5" y="-13.7" width="13" height="13.7" rx="1.6" fill="#4a86a8"/><rect x="-4.6" y="-19" width="9.2" height="6.1" rx="1" fill="#f2d2ac"/><rect x="-4.6" y="-24.4" width="9.2" height="4.4" rx="0.9" fill="#1a1426"/><rect x="-4.6" y="-21.4" width="9.2" height="1.2" fill="#ffd27a"/><rect x="-7.5" y="-20.6" width="15" height="2" rx="0.8" fill="#1a1426"/><circle cx="2" cy="-16" r="0.75" fill="#1a1426"/><circle cx="8.3" cy="-8.5" r="1.5" fill="#f2d2ac"/></g></g></g>
+<rect x="0" y="0" width="40" height="5650" fill="url(#fadeL)"/>
+<rect x="960" y="0" width="40" height="5650" fill="url(#fadeR)"/>
+<rect x="0" y="5530" width="1000" height="120" fill="url(#fadeB)"/>
+</svg>

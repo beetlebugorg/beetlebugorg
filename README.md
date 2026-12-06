@@ -1,34 +1,26 @@
-# Jeremy Collins
+<p align="center"><img src="https://beetlebug.org/img/profile/lamplighter.svg" alt="At dusk the lamplighter walks in and lights a street lamp. Its light fills the street and lights the name, and he scurries off." width="100%"></p>
 
-I'm a software and DevOps engineer by trade. In my own time I build software and 3D-printed hardware, and I write down how, so you can build them too.
+I'm a software and DevOps engineer by trade. In my own time I build fast native software in Zig and Go, and 3D-printed hardware that is designed in code. Each project has a page on [beetlebug.org](https://beetlebug.org/), and each build has a full guide.
 
-Most of my projects are fast native software in Zig and Go: a slicer for 3D printers ([zslice](https://beetlebug.org/projects/zslice/)), a touch screen and print server for Klipper printers ([Printdeck](https://beetlebug.org/projects/printdeck/)), a Tcl interpreter ([ztcl](https://beetlebug.org/ztcl/)), a Tk replacement ([ztk](https://beetlebug.org/ztk/)), a tiling window manager for macOS ([BoxedIn](https://beetlebug.org/boxedin/)), and a chartplotter for boats ([Lookout Marine](https://beetlebug.org/projects/lookout-marine/)). Before those, I made image servers ([go-dims](https://beetlebug.org/projects/go-dims/) and [mod_dims](https://beetlebug.org/projects/mod-dims/)).
+<p align="center">
+<a href="https://beetlebug.org/ztcl/"><img src="https://beetlebug.org/img/profile/feature-ztcl.webp" alt="ztcl: A sandboxed Tcl interpreter in Zig, with a bytecode VM, a garbage collector, and an experimental x86-64 JIT that is off by default." width="49%"></a>
+<a href="https://beetlebug.org/ztk/"><img src="https://beetlebug.org/img/profile/feature-ztk.webp" alt="ztk: An experimental Tk replacement in Zig, on ztcl. The plan is native GPU rendering: Metal on macOS, D3D12 on Windows, and Vulkan on Linux." width="49%"></a>
+<br>
+<a href="https://beetlebug.org/projects/zslice/"><img src="https://beetlebug.org/img/profile/feature-zslice.webp" alt="zslice: A slicer for FDM 3D printers, written from scratch in Zig. It slices a 3DBenchy in about 340 ms, and it runs in the browser too." width="49%"></a>
+<a href="https://beetlebug.org/projects/lookout-marine/"><img src="https://beetlebug.org/img/profile/feature-lookout-marine.webp" alt="Lookout Marine: A chartplotter that renders official ENC charts at 60 fps, native on six platforms." width="49%"></a>
+</p>
 
-My hardware is 3D printed and designed in code, so each dimension is a named value that you can change.
+<p align="center">
+<a href="https://beetlebug.org/projects/printdeck/"><img src="https://beetlebug.org/img/profile/mini-printdeck.webp" alt="Printdeck: The Printdeck Slate v4: a 5-inch touch screen and print server for Klipper printers, in a case on the desk. A Raspberry Pi 5 runs the Klipper host, ported to Go." width="15%"></a>
+<a href="https://beetlebug.org/projects/bittle-x-pi-addon/"><img src="https://beetlebug.org/img/profile/mini-bittle-x-pi-addon.webp" alt="Pod for Bittle X Robot: A 3D-printed pod for the Petoi Bittle X. It holds a Raspberry Pi Zero 2 W, a PiSugar S battery, an amp, a speaker and a mic." width="15%"></a>
+<a href="https://beetlebug.org/projects/bluetooth-speaker/"><img src="https://beetlebug.org/img/profile/mini-bluetooth-speaker.webp" alt="Mini: A Braun-style Bluetooth desk speaker with two 2.5-inch drivers and a printed snap-on grille." width="15%"></a>
+<a href="https://beetlebug.org/projects/espresso-cup-holder/"><img src="https://beetlebug.org/img/profile/mini-espresso-cup-holder.webp" alt="Espresso Cup Holder: A two-piece, tool-free cup stand for the Rancilio Silvia Pro X." width="15%"></a>
+<a href="https://beetlebug.org/boxedin/"><img src="https://beetlebug.org/img/profile/mini-boxedin.webp" alt="BoxedIn: Hyprland-style tiling for macOS, configured in Tcl. It is closed source and free while in preview." width="15%"></a>
+<a href="https://beetlebug.org/projects/printdeck-os/"><img src="https://beetlebug.org/img/profile/mini-printdeck-os.webp" alt="Printdeck OS: The software side of Printdeck: the Klipper host, ported to Go, with a touch screen, in a read-only Linux image for the Raspberry Pi 5." width="15%"></a>
+<a href="https://beetlebug.org/projects/go-dims/"><img src="https://beetlebug.org/img/profile/mini-go-dims.webp" alt="go-dims: An image server in Go that resizes, crops, and converts images from the URL." width="15%"></a>
+<a href="https://beetlebug.org/projects/mod-dims/"><img src="https://beetlebug.org/img/profile/mini-mod-dims.webp" alt="mod_dims: The Apache httpd module that resizes, crops, and converts images on request." width="15%"></a>
+<a href="https://beetlebug.org/projects/tekmetric-mcp/"><img src="https://beetlebug.org/img/profile/mini-tekmetric-mcp.webp" alt="Tekmetric MCP: Ask Claude about your auto repair shop's Tekmetric data in plain English." width="15%"></a>
+<a href="https://beetlebug.org/projects/penplotter/"><img src="https://beetlebug.org/img/profile/mini-penplotter.webp" alt="Pen Plotter: A table pen plotter from the parts of a Creality CR-10 V3. The stock control box runs new firmware in Go." width="15%"></a>
+</p>
 
-Each project has a page on [beetlebug.org](https://beetlebug.org/), and each 3D-printed build has a full guide.
-
-## Featured
-
-<table>
-<tr><td width="25%" valign="top"><a href="https://beetlebug.org/projects/zslice/"><img src="https://beetlebug.org/img/zslice/profile.webp" alt="zslice" width="120"></a></td><td width="25%" valign="top"><a href="https://beetlebug.org/ztcl/"><img src="https://beetlebug.org/img/ztcl/profile.webp" alt="ztcl" width="120"></a></td><td width="25%" valign="top"><a href="https://beetlebug.org/boxedin/"><img src="https://beetlebug.org/img/boxedin/profile.webp" alt="BoxedIn" width="120"></a></td><td width="25%" valign="top"><a href="https://beetlebug.org/ztk/"><img src="https://beetlebug.org/img/ztk/profile.webp" alt="ztk" width="120"></a></td></tr>
-<tr><td width="25%" valign="top"><b><a href="https://beetlebug.org/projects/zslice/">zslice</a></b><br><sub>A slicer for FDM 3D printers, written from scratch in Zig. It slices a 3DBenchy in about 340 ms, and it runs in the browser too.</sub></td><td width="25%" valign="top"><b><a href="https://beetlebug.org/ztcl/">ztcl</a></b><br><sub>A sandboxed Tcl interpreter in Zig, with a bytecode VM, a garbage collector, and an experimental x86-64 JIT that is off by default.</sub></td><td width="25%" valign="top"><b><a href="https://beetlebug.org/boxedin/">BoxedIn</a></b><br><sub>Hyprland-style tiling for macOS, configured in Tcl. It is closed source and free while in preview.</sub></td><td width="25%" valign="top"><b><a href="https://beetlebug.org/ztk/">ztk</a></b><br><sub>An experimental Tk replacement in Zig, on ztcl. The plan is native GPU rendering: Metal on macOS, D3D12 on Windows, and Vulkan on Linux.</sub></td></tr>
-</table>
-
-## More software
-
-- [Printdeck OS](https://beetlebug.org/projects/printdeck-os/): The software side of Printdeck: the Klipper host, ported to Go, with a touch screen, in a read-only Linux image for the Raspberry Pi 5.
-- [Lookout Marine](https://beetlebug.org/projects/lookout-marine/): A chartplotter that renders official ENC charts at 60 fps, native on six platforms.
-- [go-dims](https://beetlebug.org/projects/go-dims/): An image server in Go that resizes, crops, and converts images from the URL.
-- [mod_dims](https://beetlebug.org/projects/mod-dims/): The Apache httpd module that resizes, crops, and converts images on request.
-- [Tekmetric MCP](https://beetlebug.org/projects/tekmetric-mcp/): Ask Claude about your auto repair shop's Tekmetric data in plain English.
-
-## Hardware
-
-- [Printdeck](https://beetlebug.org/projects/printdeck/): The Printdeck Slate v4: a 5-inch touch screen and print server for Klipper printers, in a case on the desk. A Raspberry Pi 5 runs the Klipper host, ported to Go.
-- [Pod for Bittle X Robot](https://beetlebug.org/projects/bittle-x-pi-addon/): A 3D-printed pod for the Petoi Bittle X. It holds a Raspberry Pi Zero 2 W, a PiSugar S battery, an amp, a speaker and a mic.
-- [Mini](https://beetlebug.org/projects/bluetooth-speaker/): A Braun-style Bluetooth desk speaker with two 2.5-inch drivers and a printed snap-on grille.
-- [Espresso Cup Holder](https://beetlebug.org/projects/espresso-cup-holder/): A two-piece, tool-free cup stand for the Rancilio Silvia Pro X.
-- [Pen Plotter](https://beetlebug.org/projects/penplotter/): A table pen plotter from the parts of a Creality CR-10 V3. The stock control box runs new firmware in Go.
-
-<sub>Made from the project data of [beetlebug.org](https://beetlebug.org/).</sub>
+<p align="center"><sub>Jeremy Collins · made from the project data of <a href="https://beetlebug.org/">beetlebug.org</a></sub></p>
